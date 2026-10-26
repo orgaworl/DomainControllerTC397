@@ -1,3 +1,10 @@
+/TriCore Debug (TASKING)
+/.ads
+/.settings
+/.cproject
+/.project
+
+
 # Prerequisites
 *.d
 
