@@ -11,5 +11,5 @@ The board used for testing is the AURIX&trade; TC397 TFT (KIT_A2G_TC397_5V_TFT).
 - Ethernet and Lwip
 - Uart shell for debug
 - CAN and CANFD
-- link
+- LIN
 - FLEXRAY
